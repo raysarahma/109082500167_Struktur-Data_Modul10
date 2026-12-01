@@ -751,7 +751,7 @@ int main() {
 
 ### Output Unguided :
 Output Latihan 1, 2, dan 3
-![Screenshot Output Unguided Latihan 1, 2, dan 3](https://github.com/raysarahma/109082500167_Struktur-Data_Modul10/blob/main/output/output-unguided.png)
+(https://github.com/raysarahma/109082500167_Struktur-Data_Modul10/blob/main/output/output-unguide.png)
 
 penjelasan unguided : Di unguided ini saya bikin ADT Binary Search Tree pakai linked list, dibagi jadi bstree.h, bstree.cpp, sama main.cpp. Node-nya punya info bertipe integer dan dua pointer yaitu left sama right, terus address adalah pointer ke Node. Latihan 1, 2, dan 3 saya jadikan satu ADT, jadi semua fungsi ada di bstree.h dan dipanggil dari satu main.cpp. Outputnya juga keluar sekaligus dalam sekali run, dan saya kasih judul "Latihan 1 & 2" sama "Latihan 3" biar kelihatan bagian mana hasil latihan yang mana. Di modul, main-nya manggil `InOrder(root)`, `hitungNode(root)`, dan `hitungTotal(root)`, padahal nama di soal `printInorder`, `hitungJumlahNode`, dan `hitungTotalInfo(root, start)`, jadi di main saya ganti pakai nama yang sesuai soal biar bisa dicompile.
 
